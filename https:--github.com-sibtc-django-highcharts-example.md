@@ -1,0 +1,1 @@
+https://github.com/sibtc/django-highcharts-example
