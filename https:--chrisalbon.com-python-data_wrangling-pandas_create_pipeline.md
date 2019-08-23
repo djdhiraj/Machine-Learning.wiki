@@ -9,3 +9,6 @@ https://medium.com/m/callback/google?state=%7Chttps%3A%2F%2Fmedium.com%2Fbigdata
 
 
 https://github.com/BigDataRepublic/kickerscore/blob/master/backend/src/kickerapp/view_models.py
+
+
+https://github.com/StevenReitsma/kaggle-diabetic-retinopathy
